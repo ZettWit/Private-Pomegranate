@@ -3,6 +3,8 @@
     <TargetFramework>net10.0-windows10.0.22621.0</TargetFramework>
     <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
     <RootNamespace>Pomegranate.Engines</RootNamespace>
+    <!-- The PDF editor calls PDFium through function pointers and raw buffers. -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\Pomegranate.Core\Pomegranate.Core.csproj" />
@@ -11,6 +13,7 @@
     <InternalsVisibleTo Include="Pomegranate.Engines.Tests" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="bblanchon.PDFium.Win32" />
     <PackageReference Include="ExcelDataReader" />
     <PackageReference Include="Magick.NET-Q16-AnyCPU" />
     <PackageReference Include="MiniExcel" />

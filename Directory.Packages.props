@@ -8,6 +8,8 @@
     <PackageVersion Include="ExcelDataReader" Version="3.9.0" />
     <PackageVersion Include="Magick.NET-Q16-AnyCPU" Version="15.1.0" />
     <PackageVersion Include="MiniExcel" Version="1.47.1" />
+    <!-- PDFium (Google's PDF engine, BSD-3/Apache-2.0) for the PDF editor: rendering, text, editing, forms. -->
+    <PackageVersion Include="bblanchon.PDFium.Win32" Version="161.0.8206" />
     <PackageVersion Include="PdfPig" Version="0.1.16" />
     <!-- 6.2.4 is the last MIT release; 6.5 moved to AGPL-3.0, which an MIT app can't link. Don't upgrade. -->
     <PackageVersion Include="PDFsharp" Version="6.2.4" />
